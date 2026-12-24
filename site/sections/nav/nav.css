@@ -4,18 +4,20 @@
 .nav-links { position: relative; display: flex; gap: var(--s-6); }
 .nav-links a { padding: 10px 0; color: var(--cream); font-size: var(--fs-ui); font-weight: 600; text-decoration: none; }
 .nav-bar {
-  position: absolute; left: 0; bottom: 0; width: 0; height: 3px; background: var(--gold);
+  position: absolute; left: 0; top: 0; width: 0; height: 3px; background: var(--gold);
   transition: transform var(--t-move) var(--ease-out), width var(--t-move) var(--ease-out);
 }
-.nav-toggle { display: none; }
 @media (max-width: 999px) {
-  .nav-toggle { display: inline-flex; min-height: 44px; }
-  .nav-links { display: none; }
-  .nav-links.is-open {
-    display: grid; gap: 0; position: absolute; left: 0; right: 0; top: 100%;
-    background: var(--pine); padding: 0 var(--gutter) var(--s-5);
-  }
-  .nav-links a { padding: 14px 0; border-top: 1px solid var(--forest); }
-  .nav-links a[aria-current] { font-style: italic; }
-  .nav-bar { display: none; }
+  .nav-name { font-size: 1.25rem; }
+  .nav-links { gap: var(--s-4); }
+  .nav-links a { font-size: var(--fs-nav); }
 }
+/* Phones: the name and the 7 links make 8, so they sit in 2 rows of 4. No menu to open. */
+@media (max-width: 699px) {
+  .nav-inner { position: relative; display: grid; grid-template-columns: repeat(4, auto); grid-template-rows: 44px 44px; justify-content: space-between; align-items: center; }
+  .nav-links { display: contents; }
+  .nav-links a { display: flex; align-items: center; height: 44px; padding: 0; }
+  .nav-name { font-size: var(--fs-nav); }
+  .nav-bar { top: -5px; }   /* keeps the gold off the cream below the second row */
+}
+@media (max-width: 359px) { .nav-inner { padding: 0 var(--s-4); } }

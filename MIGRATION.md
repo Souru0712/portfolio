@@ -47,7 +47,7 @@ Not used by the new site: `ui_kits/`, root `colors_and_type.css`, root `assets/`
 - [x] Cover opens by drag, click, Enter and touch, and closes with Escape
 - [x] Lineage map lines match the stacks on the project cards
 - [x] With reduced motion on, everything still works and nothing slides
-- [x] Phone menu opens and closes
+- [x] Every nav link shows on phones, with no menu to open
 - [x] Resume downloads, projects load from the API and from the fallback list (API checked with test data)
 - [ ] Form sends one real message from the live site (so far checked with a stand-in for EmailJS)
 - [x] Every link, button and field shows a focus ring

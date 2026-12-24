@@ -2,6 +2,7 @@
 
 - Content is 1120 px wide at most. Side padding: 24 px on phones, 48 px from 768 px up.
 - Section padding: 72 px on phones, 120 px on desktop.
+- The nav is 72 px tall, and 88 px under 700 px, where it has two rows. `--nav-h` holds it, so links stop below the bar.
 - Use only the spacing steps in `layout.css`. The 44 px step is the main gap between blocks on the Instagram slides. [Brand]
 - Text is left-aligned. Centering works on a slide, not on a long page. [Web]
 - Every grid is 1 column under 768 px. Nothing scrolls sideways at 360 px.

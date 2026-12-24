@@ -50,7 +50,7 @@ window.Motion = (function () {
     if (!bar) return;
     if (!link) { bar.style.width = '0px'; return; }
     bar.style.width = link.offsetWidth + 'px';
-    bar.style.transform = `translateX(${link.offsetLeft}px)`;
+    bar.style.transform = `translate(${link.offsetLeft}px, ${link.offsetTop + link.offsetHeight - bar.offsetHeight}px)`;
   }
 
   return { reduced, reveal, snapshot, follow };

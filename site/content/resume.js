@@ -1,4 +1,4 @@
-/* The stats and "looking for" from the old Resume.jsx. Numbers and wording are unchanged. */
+/* The stats are from the old Resume.jsx, unchanged. Oscar gave the new "looking for" text on 2026-12-24. */
 window.CONTENT = Object.assign(window.CONTENT || {}, {
   resume: {
     file: 'assets/documents/oscar_lam_ho_resume.pdf',
@@ -10,8 +10,8 @@ window.CONTENT = Object.assign(window.CONTENT || {}, {
       { value: 'infinity', label: 'cups of coffee' },
     ],
     lookingFor: [
-      'Full-time, remote-first, data engineering or data-related roles.',
-      'Also open to consulting on S3/Snowflake + dbt + Airflow setups.',
+      'Full-time entry-level or junior data engineer roles, or other data-related roles.',
+      'Also open to consulting on workflow automation, data setups and Vontry.',
     ],
   },
 });

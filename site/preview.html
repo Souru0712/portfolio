@@ -3,7 +3,6 @@
 <title>Component preview: Oscar Lam Ho</title><link rel="icon" href="assets/logo/favicon.svg"><link rel="stylesheet" href="styles.css"></head><body>
 <!-- Shows every component with the real CSS and scripts. Not linked from the site. -->
 <header class="nav on-pine"><div class="container nav-inner"><a class="nav-name" href="#top">Oscar Lam Ho</a>
-<button class="btn nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
 <nav class="nav-links" id="nav-links"><a href="#colors">Colors</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#parts">Parts</a><span class="nav-bar"></span></nav></div></header>
 <main>
 <section class="hero" id="top"><div class="hero-strip"></div><div class="hero-stage">
@@ -35,12 +34,7 @@
     play();
   });
 
-  const menu = document.querySelector('.nav-toggle'), linksBox = document.getElementById('nav-links');
-  const links = [...linksBox.querySelectorAll('a')], bar = document.querySelector('.nav-bar');
-  const setMenu = (o) => { linksBox.classList.toggle('is-open', o); menu.setAttribute('aria-expanded', String(o)); };
-  menu.addEventListener('click', () => setMenu(!linksBox.classList.contains('is-open')));
-  linksBox.addEventListener('click', () => setMenu(false));
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+  const links = [...document.querySelectorAll('#nav-links a')], bar = document.querySelector('.nav-bar');
   const spy = () => {
     const now = links.filter((a) => document.querySelector(a.hash).getBoundingClientRect().top < 200).pop();
     links.forEach((a) => a === now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));

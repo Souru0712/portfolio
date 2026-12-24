@@ -9,7 +9,7 @@ The words and facts, kept apart from the design so a style change can never edit
 | `projects.js` | `FALLBACK_PROJECTS` in `Projects.jsx`. Tools and data walks come from each repo |
 | `skills.js` | `SKILL_GROUPS` in `Skills.jsx`, without the levels |
 | `experience.js` | `EXPERIENCE` in `Experience.jsx`. Education comes from the résumé PDF |
-| `resume.js` | The stats and "looking for" in `Resume.jsx` |
+| `resume.js` | The stats in `Resume.jsx`. "Looking for" is Oscar’s own text from December 2026 |
 
 There is no build step, so each file sets a global: `window.CONTENT = Object.assign(window.CONTENT || {}, { skills: [...] });`
 

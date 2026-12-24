@@ -35,6 +35,7 @@ At 1080 x 1350 px: title 104 bold / 1.02, italic subtitle 66 / 1.15, item name 1
 | Body | `1.125rem` | 400 | 1.6 | Ink | Paragraphs |
 | Label italic | `1.125rem` | 400 italic | 1.3 | Muted | Small line above a heading |
 | Small | `0.9375rem` | 400 | 1.45 | Muted | Dates, captions |
+| Nav under 1000 px | `clamp(0.8125rem, 3.85vw, 0.9375rem)` | 600 | 1.6 | Cream | Keeps all 7 links in view |
 | Chip, button, nav | `0.9375rem` to `1.0625rem` | 600 | 1.2 | By component | UI |
 
 ## Rules

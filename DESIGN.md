@@ -59,7 +59,7 @@ Things point one way only. A component never knows which section it is in. Found
 
 | Section | Components |
 |---|---|
-| nav | button |
+| nav | none |
 | hero | button, arrow-circle, photo |
 | about | section-heading, chip, text-link, photo |
 | vontry | section-heading, button, data-walk, card, chip, text-link |
