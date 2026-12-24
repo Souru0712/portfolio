@@ -42,7 +42,7 @@ portfolio/
     │       experience, resume, contact, footer
     │
     ├── content/              the words and facts
-    └── assets/               icons, logo, images, audio, documents
+    └── assets/               icons, logo, images, documents
 ```
 
 Each folder holds its own spec (`.md`) and code (`.css`, plus `.js` or `.jsx` when needed). To change the button, open `components/button/` and nothing else.
@@ -68,4 +68,4 @@ Things point one way only. A component never knows which section it is in. Found
 | experience | section-heading, card |
 | resume | section-heading, key-figure, button |
 | contact | section-heading, form-field, button, text-link |
-| footer | button |
+| footer | none |

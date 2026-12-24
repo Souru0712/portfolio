@@ -11,7 +11,7 @@ From the terminal site in `ui_kits/portfolio/` to `site/`. Work on a branch. Del
 | `ui_kits/portfolio/index.html` | `site/index.html` |
 | `ui_kits/portfolio/{Nav,Hero,Projects,Skills,Experience,Resume,Contact}.jsx` | `site/sections/<name>/<Name>.jsx` |
 | `ui_kits/portfolio/assets/profile.jpg` | `site/assets/images/` |
-| `ui_kits/portfolio/assets/boot.mp3` | `site/assets/audio/` |
+| `ui_kits/portfolio/assets/boot.mp3` | Deleted. Oscar took the music off the site |
 | `ui_kits/portfolio/assets/oscar_lam_ho_resume.pdf` | `site/assets/documents/` |
 
 In `vercel.json`, change both destinations from `/ui_kits/portfolio/` to `/site/`.

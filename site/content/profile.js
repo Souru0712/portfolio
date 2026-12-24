@@ -21,7 +21,6 @@ window.CONTENT = Object.assign(window.CONTENT || {}, {
       linkedin: { label: 'linkedin.com/in/oscarlam84', href: 'https://www.linkedin.com/in/oscarlam84/' },
       instagram: { label: 'instagram.com/souru.0712', href: 'https://www.instagram.com/souru.0712/' },
     },
-    song: 'End of Beginning (Instrumental) by Djo',
     copyright: '© 2026 Oscar. Built with HTML, React, and far too much coffee.',
   },
 });
