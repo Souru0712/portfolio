@@ -1,0 +1,24 @@
+.lineage { position: relative; }
+.lineage-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.lineage-lines path { fill: none; stroke: var(--line); stroke-width: 2; }
+.lineage-lines path.is-on {
+  stroke: var(--forest); stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 0;
+  animation: lineage-draw 520ms var(--ease-out);
+}
+@keyframes lineage-draw { from { stroke-dashoffset: 1; } }
+.lineage-dot { fill: var(--gold); }
+
+.lineage-cols { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); justify-content: space-between; column-gap: clamp(48px, 18vw, 240px); }
+.lineage-col { display: flex; flex-direction: column; justify-content: space-around; gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
+.lineage-col:last-child { justify-self: end; }
+.lineage-node {
+  min-height: 44px; padding: 8px 16px; text-align: left; cursor: pointer;
+  background: var(--white); color: var(--pine); border: 1px solid var(--forest); border-radius: var(--r-pill);
+  font-size: var(--fs-small); font-weight: 600; line-height: 1.2;
+  transition: background-color var(--t-fast), color var(--t-fast), border-color var(--t-fast);
+}
+.lineage-col:last-child .lineage-node { width: 100%; border-radius: var(--r-input); }
+.lineage-node.is-on { background: var(--forest); color: var(--cream); }
+.lineage.has-pick .lineage-node:not(.is-on) { border-color: var(--line); color: var(--muted); }
+.lineage-status { min-height: 3em; margin: var(--s-5) 0 0; }
+@media (max-width: 767px) { .lineage-node { padding: 8px 12px; } }

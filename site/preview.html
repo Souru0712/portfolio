@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Component preview: Oscar Lam Ho</title><link rel="icon" href="assets/logo/favicon.svg"><link rel="stylesheet" href="styles.css"></head><body>
+<!-- Shows every component with the real CSS and scripts. Not linked from the site. -->
+<header class="nav on-pine"><div class="container nav-inner"><a class="nav-name" href="#top">Oscar Lam Ho</a>
+<button class="btn nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+<nav class="nav-links" id="nav-links"><a href="#colors">Colors</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#parts">Parts</a><span class="nav-bar"></span></nav></div></header>
+<main>
+<section class="hero" id="top"><div class="hero-strip"></div><div class="hero-stage">
+<div class="hero-behind" id="hero-behind"><p class="label">Behind the cover</p><ul><li>Love Coffee</li><li>Sushi Crafter</li><li>Latte Art Designer</li><li>Ramen Enthusiast</li></ul></div>
+<div class="hero-cover on-pine"><h1 class="display">Oscar Lam Ho</h1><p class="display-italic">Data Engineer in Progress</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#parts">Download resume</a><a class="btn" href="#projects">See projects</a></div>
+<button class="arrow-circle hero-handle" aria-expanded="false" aria-controls="hero-behind" aria-label="Pull back the cover"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button></div></div></section>
+<section class="section" id="colors"><div class="container"><h2 class="h2" data-reveal>Colors</h2><div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(120px,1fr))" data-reveal><div><div style="height:88px;border-radius:16px;border:1px solid var(--line);background:var(--cream)"></div><p class="small" style="margin-top:8px"><strong>Cream</strong></p></div><div><div style="height:88px;border-radius:16px;border:1px solid var(--line);background:var(--pine)"></div><p class="small" style="margin-top:8px"><strong>Pine</strong></p></div><div><div style="height:88px;border-radius:16px;border:1px solid var(--line);background:var(--forest)"></div><p class="small" style="margin-top:8px"><strong>Forest</strong></p></div><div><div style="height:88px;border-radius:16px;border:1px solid var(--line);background:var(--gold)"></div><p class="small" style="margin-top:8px"><strong>Gold</strong></p></div><div><div style="height:88px;border-radius:16px;border:1px solid var(--line);background:var(--ink)"></div><p class="small" style="margin-top:8px"><strong>Ink</strong></p></div><div><div style="height:88px;border-radius:16px;border:1px solid var(--line);background:var(--muted)"></div><p class="small" style="margin-top:8px"><strong>Muted</strong></p></div><div><div style="height:88px;border-radius:16px;border:1px solid var(--line);background:var(--white)"></div><p class="small" style="margin-top:8px"><strong>White</strong></p></div></div></div></section>
+<section class="section" id="projects"><div class="container"><h2 class="h2" data-reveal>Projects</h2><div class="chips" id="filters" style="margin-bottom:32px"><button class="chip" aria-pressed="true">All</button><button class="chip" aria-pressed="false">Python</button><button class="chip" aria-pressed="false">SQL</button><button class="chip" aria-pressed="false">Streamlit</button><button class="chip" aria-pressed="false">Docker</button><button class="chip" aria-pressed="false">Airflow</button><button class="chip" aria-pressed="false">Kafka</button><button class="chip" aria-pressed="false">Reddit API</button></div><div class="grid grid-2" id="cards"><article class="card stack" data-key="0" data-tools="Python|SQL"><p class="label">Live</p><h3 class="h3">MTA Subway Reliability Tracker</h3><p style="margin:0">Tracks and analyzes NYC MTA subway reliability metrics with automated data pipelines.</p><ul class="chips"><li class=chip>Python</li><li class=chip>SQL</li></ul></article><article class="card stack" data-key="1" data-tools="Python|Streamlit|SQL"><p class="label">Live</p><h3 class="h3">NYC 311 Service Equity</h3><p style="margin:0">Dashboard analyzing NYC 311 service request equity across city boroughs.</p><ul class="chips"><li class=chip>Python</li><li class=chip>Streamlit</li><li class=chip>SQL</li></ul></article><article class="card stack" data-key="2" data-tools="Python|Docker|Airflow"><p class="label">Live</p><h3 class="h3">Inventory Management</h3><p style="margin:0">Docker-orchestrated system for automatic inventory management and sales reporting.</p><ul class="chips"><li class=chip>Python</li><li class=chip>Docker</li><li class=chip>Airflow</li></ul></article><article class="card stack" data-key="3" data-tools="Python|Kafka"><p class="label">Live</p><h3 class="h3">Vitals Realtime Datastream</h3><p style="margin:0">Real-time vitals data streaming pipeline using event-driven architecture.</p><ul class="chips"><li class=chip>Python</li><li class=chip>Kafka</li></ul></article><article class="card stack" data-key="4" data-tools="Python"><p class="label">In progress</p><h3 class="h3">Local Buzz Event Awareness</h3><p style="margin:0">ETL pipeline for aggregating and surfacing local event awareness data.</p><ul class="chips"><li class=chip>Python</li></ul></article><article class="card stack" data-key="5" data-tools="Python|Reddit API"><p class="label">Live</p><h3 class="h3">Reddit Posts Engineering</h3><p style="margin:0">Data engineering pipeline for ingesting and analyzing Reddit posts at scale.</p><ul class="chips"><li class=chip>Python</li><li class=chip>Reddit API</li></ul></article></div></div></section>
+<section class="section" id="skills"><div class="container"><h2 class="h2" data-reveal>Skills</h2><div id="map"></div></div></section>
+<section class="section" id="parts"><div class="container"><h2 class="h2" data-reveal>Parts</h2><div class="grid grid-2">
+<div class="stack"><p class="lead">Lead text introduces a section in one or two sentences.</p><p style="margin:0">Body text is ink on cream. <a class="link" href="#parts">This is a link</a>.</p>
+<p class="figure"><span class="figure-value">4+</span><span class="small">shipped end-to-end pipelines</span></p><div class="chips"><a class="btn btn-primary" href="#parts">Primary</a><a class="btn" href="#parts">Secondary</a></div></div>
+<form class="stack" onsubmit="return false"><label class="field">Your email<input class="input" type="email"></label><label class="field">What are you working on?<textarea class="input"></textarea></label><p class="error">Add your email so I can reply.</p><p class="success">Message sent.</p><button class="btn btn-primary">Send</button></form></div></div></section>
+</main>
+<footer class="footer on-pine"><div class="container"><p class="small">Footer</p></div></footer>
+<script src="motion/motion.js"></script><script src="components/lineage-map/lineage-map.js"></script><script src="sections/hero/cover.js"></script>
+<script>
+  Motion.reveal(document.body);
+  pullBackCover(document.querySelector('.hero'));
+  lineageMap(document.getElementById('map'), [{"name": "MTA Subway Reliability Tracker", "tools": ["Python", "SQL"]}, {"name": "NYC 311 Service Equity", "tools": ["Python", "Streamlit", "SQL"]}, {"name": "Inventory Management", "tools": ["Python", "Docker", "Airflow"]}, {"name": "Vitals Realtime Datastream", "tools": ["Python", "Kafka"]}, {"name": "Local Buzz Event Awareness", "tools": ["Python"]}, {"name": "Reddit Posts Engineering", "tools": ["Python", "Reddit API"]}]);
+
+  const cards = document.getElementById('cards'), all = [...cards.children];
+  document.getElementById('filters').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    document.querySelectorAll('#filters button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    const play = Motion.snapshot(cards);
+    cards.replaceChildren(...all.filter((c) => b.textContent === 'All' || c.dataset.tools.split('|').includes(b.textContent)));
+    play();
+  });
+
+  const menu = document.querySelector('.nav-toggle'), linksBox = document.getElementById('nav-links');
+  const links = [...linksBox.querySelectorAll('a')], bar = document.querySelector('.nav-bar');
+  const setMenu = (o) => { linksBox.classList.toggle('is-open', o); menu.setAttribute('aria-expanded', String(o)); };
+  menu.addEventListener('click', () => setMenu(!linksBox.classList.contains('is-open')));
+  linksBox.addEventListener('click', () => setMenu(false));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+  const spy = () => {
+    const now = links.filter((a) => document.querySelector(a.hash).getBoundingClientRect().top < 200).pop();
+    links.forEach((a) => a === now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    Motion.follow(bar, now);
+  };
+  addEventListener('scroll', spy, { passive: true }); addEventListener('resize', spy); spy();
+</script></body></html>

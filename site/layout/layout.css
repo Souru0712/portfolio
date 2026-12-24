@@ -1,0 +1,25 @@
+:root {
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 44px; --s-8: 64px; --s-9: 96px; --s-10: 120px;
+  --content-max: 1120px;
+  --nav-h: 72px;
+  --gutter: 24px;
+  --section-y: 72px;
+  --r-card: 16px; --r-photo: 24px; --r-input: 12px; --r-pill: 999px;
+}
+@media (min-width: 768px) { :root { --gutter: 48px; --section-y: 120px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+.section   { padding: var(--section-y) 0; scroll-margin-top: var(--nav-h); }
+.container { max-width: calc(var(--content-max) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
+.stack     { display: grid; gap: var(--s-4); justify-items: start; align-content: start; }
+.grid      { display: grid; gap: var(--s-5); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 768px) {
+  .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}

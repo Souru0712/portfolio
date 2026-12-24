@@ -1,0 +1,17 @@
+# Layout
+
+- Content is 1120 px wide at most. Side padding: 24 px on phones, 48 px from 768 px up.
+- Section padding: 72 px on phones, 120 px on desktop.
+- Use only the spacing steps in `layout.css`. The 44 px step is the main gap between blocks on the Instagram slides. [Brand]
+- Text is left-aligned. Centering works on a slide, not on a long page. [Web]
+- Every grid is 1 column under 768 px. Nothing scrolls sideways at 360 px.
+
+| Shape | Radius |
+|---|---|
+| Cards | 16 px [Brand] |
+| Photos | 24 px [Brand] |
+| Chips, buttons | Full pill |
+| Inputs | 12 px [Web] |
+| Nav, hero, footer | 0 [Brand] |
+
+No shadows anywhere. Cards stand out because they are white on cream with a thin line. [Brand]

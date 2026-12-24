@@ -1,0 +1,10 @@
+.h2 {
+  margin: 0; font-size: var(--fs-h2); font-weight: 700; line-height: 1.05;
+  color: var(--pine); font-variation-settings: var(--cut-large);
+}
+.h2::after {
+  content: ''; display: block; width: 96px; height: 8px;
+  margin: 12px 0 var(--s-7); background: var(--gold);
+}
+.h2.will-reveal::after { transform: scaleX(0); transform-origin: left; }
+.h2.will-reveal.is-in::after { transform: none; transition: transform 600ms var(--ease-out) 200ms; }

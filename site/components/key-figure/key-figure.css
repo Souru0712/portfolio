@@ -1,0 +1,6 @@
+.figure { margin: 0; }
+.figure-value {
+  display: block; color: var(--pine); font-size: var(--fs-figure); font-weight: 600; line-height: 1;
+  font-variation-settings: var(--cut-large);
+}
+.figure-value::after { content: ''; display: block; width: 48px; height: 6px; margin: var(--s-3) 0; background: var(--gold); }

@@ -1,0 +1,51 @@
+.walk { display: grid; gap: var(--s-6); width: 100%; }
+
+/* The line. --n is the number of steps, --i the current one. Both come from DataWalk.jsx. */
+.walk-line { position: relative; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
+.walk-line::before, .walk-done {
+  content: ''; position: absolute; left: 10px; top: 21px; height: 2px;
+  width: calc(100% - 100% / var(--n)); background: var(--line);
+}
+.walk-done {
+  background: var(--forest); transform-origin: left; transform: scaleX(calc(var(--i) / (var(--n) - 1)));
+  transition: transform var(--t-move) var(--ease-out);
+}
+.walk-stop {
+  position: relative; min-height: 44px; padding: 40px var(--s-2) 0 0; border: 0; background: transparent;
+  color: var(--muted); font-size: var(--fs-ui); font-weight: 600; line-height: 1.3; text-align: left; cursor: pointer;
+  transition: color var(--t-fast);
+}
+.walk-stop::before {
+  content: ''; position: absolute; left: 3px; top: 15px; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--white); border: 2px solid var(--forest); transition: background-color var(--t-fast);
+}
+.walk-stop.is-past::before { background: var(--forest); }
+.walk-stop[aria-selected="true"] { color: var(--pine); }
+@media (hover: hover) { .walk-stop:hover { color: var(--forest); } }
+.walk-dot {
+  position: absolute; left: 0; top: 12px; width: calc(100% / var(--n)); pointer-events: none;
+  transform: translateX(calc(var(--i) * 100%)); transition: transform var(--t-move) var(--ease-out);
+}
+.walk-dot::before { content: ''; display: block; width: 20px; height: 20px; border-radius: 50%; background: var(--gold); border: 3px solid var(--pine); }
+
+/* Every step sits in the same grid cell, so the page never jumps when the step changes. */
+.walk-panels { display: grid; grid-template-columns: minmax(0, 1fr); }
+.walk-panel {
+  grid-area: 1 / 1; display: grid; gap: var(--s-5); align-content: start;
+  visibility: hidden; opacity: 0; transition: opacity var(--t-fast);
+}
+.walk-panel.is-on { visibility: visible; opacity: 1; }
+.walk-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); }
+.shot { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--r-card); }
+
+@media (min-width: 768px) {
+  .walk-panel { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-7); }
+  .walk-panel.has-shot { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto 1fr; }
+  .walk-shot { grid-column: 2; grid-row: 1 / span 2; }
+}
+@media (max-width: 767px) {
+  .walk-buttons { order: 1; }
+  .walk-panels { order: 2; }   /* the buttons stay next to the line, above the long text */
+  .walk-stop { min-height: 44px; padding: 0; }
+  .walk-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}

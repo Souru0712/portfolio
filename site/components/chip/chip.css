@@ -1,0 +1,9 @@
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.chip {
+  background: var(--forest); color: var(--cream);
+  border: 1px solid var(--forest); border-radius: var(--r-pill);
+  padding: 8px 16px; font-size: var(--fs-small); font-weight: 600; line-height: 1.2;
+}
+button.chip { min-height: 44px; cursor: pointer; transition: background-color var(--t-fast), color var(--t-fast); }
+button.chip[aria-pressed="false"] { background: transparent; color: var(--forest); }
+@media (hover: hover) { button.chip[aria-pressed="false"]:hover { background: var(--white); } }

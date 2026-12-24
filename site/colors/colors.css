@@ -1,0 +1,19 @@
+:root {
+  --cream:  #F4F1E8;
+  --pine:   #14352A;
+  --forest: #245C47;
+  --gold:   #C9A227;
+  --gold-hover: #B08D1F;
+  --ink:    #101A15;
+  --muted:  #5B6B63;
+  --white:  #FFFFFF;
+  --berry:  #893555;                    /* form errors only */
+  --line:   rgba(16, 26, 21, 0.12);     /* card borders, dividers */
+}
+body { background: var(--cream); color: var(--ink); }
+
+:focus-visible { outline: 3px solid var(--forest); outline-offset: 2px; }
+.on-pine { background: var(--pine); color: var(--cream); }
+.on-pine :focus-visible { outline-color: var(--gold); }
+.on-pine .h2, .on-pine .small { color: var(--cream); }
+.on-pine .label { color: var(--gold); }

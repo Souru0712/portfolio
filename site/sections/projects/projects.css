@@ -1,0 +1,9 @@
+.project-filters { margin-bottom: var(--s-6); }
+.project-grid { grid-auto-flow: dense; }   /* the open card takes a full row, and the next one fills the gap */
+.project { scroll-margin-top: calc(var(--nav-h) + var(--s-4)); }
+.project.is-open { grid-column: 1 / -1; }
+.project-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3) var(--s-5); }
+.project-walk { width: 100%; padding-top: var(--s-6); border-top: 1px solid var(--line); margin-top: var(--s-3); }
+@media (min-width: 768px) {
+  .project:not(.is-open) { grid-template-rows: auto auto 1fr auto auto; }   /* chips and links line up across a row */
+}

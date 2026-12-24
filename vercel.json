@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/", "destination": "/ui_kits/portfolio/index.html" },
-    { "source": "/((?!api/).*)", "destination": "/ui_kits/portfolio/$1" }
+    { "source": "/", "destination": "/site/index.html" },
+    { "source": "/((?!api/).*)", "destination": "/site/$1" }
   ]
 }

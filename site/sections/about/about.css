@@ -1,0 +1,9 @@
+.about-side { gap: var(--s-5); }
+.about-photo { max-width: 240px; }
+.facts { width: 100%; margin: 0; }
+.facts > div { display: grid; gap: var(--s-1); padding: var(--s-3) 0; border-top: 1px solid var(--line); }
+.facts dd { margin: 0; }
+@media (min-width: 768px) {
+  .about-grid { grid-template-columns: minmax(0, 1fr) 240px; column-gap: var(--s-9); }
+  .facts > div { grid-template-columns: 10rem minmax(0, 1fr); gap: var(--s-4); align-items: baseline; }
+}

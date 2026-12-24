@@ -1,0 +1,37 @@
+.vontry { scroll-margin-top: var(--nav-h); }
+.vontry-cover { padding: var(--section-y) 0; }
+.vontry-cover-grid { display: grid; gap: var(--s-7); align-items: center; }
+.vontry-cover .h2::after { margin-bottom: var(--s-2); }
+.vontry-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-9); padding-top: var(--section-y); padding-bottom: var(--section-y); }
+
+/* Try the ledger */
+.vontry-ledger { scroll-margin-top: calc(var(--nav-h) + var(--s-6)); }
+.ledger { column-gap: var(--s-7); }
+.ledger-buttons { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.ledger-says { min-height: 6.4em; margin: 0; max-width: 62ch; color: var(--forest); font-weight: 600; }
+.ledger-sums { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); margin: 0; }
+.ledger-sums dd { margin: 0; color: var(--pine); font-size: var(--fs-h2); font-weight: 600; line-height: 1.1; font-variation-settings: var(--cut-large); }
+.ledger-sums .small { font-variation-settings: var(--cut-small); font-weight: 400; }
+.ledger-rows { height: 200px; margin: var(--s-5) 0; overflow-y: auto; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ledger-rows table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.ledger-rows th, .ledger-rows td { padding: 10px 0 10px var(--s-3); border-bottom: 1px solid var(--line); text-align: right; font-weight: 400; line-height: 1.35; white-space: nowrap; }
+.ledger-rows th:first-child { padding-left: 0; text-align: left; white-space: normal; }
+.ledger-rows thead th { position: sticky; top: 0; z-index: 1; background: var(--white); color: var(--muted); font-size: var(--fs-small); font-style: italic; }
+.ledger-rows td { font-weight: 600; }
+.ledger-rows .is-undone { color: var(--muted); text-decoration: line-through; }
+.ledger-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-3); }
+
+/* Skills, like the lines of a resume */
+.vontry-skills-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s-2) var(--s-5); margin-bottom: var(--s-5); }
+.vontry-skills { margin: 0; padding: 0; list-style: none; }
+.vontry-skills > li { display: grid; gap: var(--s-4); padding: var(--s-6) 0; border-top: 1px solid var(--line); }
+.vontry-proof { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin: 0; }
+
+@media (min-width: 768px) {
+  .vontry-cover-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .ledger, .vontry-skills > li { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .vontry-skills > li { column-gap: var(--s-7); }
+  .ledger { grid-template-rows: auto 1fr; }
+  .ledger-card { grid-column: 2; grid-row: 1 / span 2; }
+  .ledger-rows { height: 336px; }
+}

@@ -1,0 +1,5 @@
+.experience > .lead { margin-bottom: var(--s-3); }
+@media (min-width: 768px) {
+  .experience { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: start; }
+  .experience > .lead { grid-column: 1 / -1; }
+}

@@ -1,0 +1,14 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  min-height: 48px; padding: 10px 24px; border-radius: var(--r-pill);
+  border: 2px solid var(--forest); background: transparent; color: var(--forest);
+  font-size: var(--fs-ui); font-weight: 600; line-height: 1.2;
+  text-decoration: none; cursor: pointer;
+  transition: background-color var(--t-fast), color var(--t-fast), border-color var(--t-fast);
+}
+.btn:hover { background: var(--forest); color: var(--cream); }
+.on-pine .btn { border-color: var(--cream); color: var(--cream); }
+.on-pine .btn:hover { background: var(--cream); color: var(--pine); }
+.btn.btn-primary { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.btn.btn-primary:hover { background: var(--gold-hover); border-color: var(--gold-hover); color: var(--ink); }
+.btn:disabled { background: transparent; border-color: var(--muted); color: var(--muted); cursor: default; }

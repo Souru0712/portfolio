@@ -1,0 +1,7 @@
+.link {
+  color: var(--forest); text-decoration: underline;
+  text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 4px;
+  transition: color var(--t-fast);
+}
+.link:hover { color: var(--pine); }
+.on-pine .link, .on-pine .link:hover { color: var(--cream); }

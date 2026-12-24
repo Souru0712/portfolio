@@ -1,0 +1,7 @@
+.arrow-circle {
+  width: 56px; height: 56px; padding: 0; border: 0; border-radius: 50%;
+  display: grid; place-items: center; background: var(--gold); color: var(--ink);
+  cursor: pointer; transition: background-color var(--t-fast);
+}
+.arrow-circle:hover { background: var(--gold-hover); }
+.arrow-circle svg { width: 26px; height: 26px; transition: transform var(--t-move) var(--ease-out); }

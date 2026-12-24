@@ -1,0 +1,15 @@
+:root {
+  --ease-out: cubic-bezier(0.22, 0.8, 0.3, 1);
+  --t-fast: 160ms;                      /* color and border changes */
+  --t-move: 480ms;                      /* things that travel */
+}
+/* motion.js adds .will-reveal, so without JavaScript nothing is ever hidden */
+.will-reveal { opacity: 0; transform: translateY(16px); }
+.will-reveal.is-in {
+  opacity: 1; transform: none;
+  transition: opacity var(--t-move) var(--ease-out), transform var(--t-move) var(--ease-out);
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
