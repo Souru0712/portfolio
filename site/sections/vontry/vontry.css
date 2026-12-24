@@ -12,8 +12,9 @@
 .ledger-sums { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); margin: 0; }
 .ledger-sums dd { margin: 0; color: var(--pine); font-size: var(--fs-h2); font-weight: 600; line-height: 1.1; font-variation-settings: var(--cut-large); }
 .ledger-sums .small { font-variation-settings: var(--cut-small); font-weight: 400; }
-.ledger-rows { height: 200px; margin: var(--s-5) 0; overflow-y: auto; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.ledger-rows table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+/* The padding keeps the numbers clear of the scroll bar. The gutter saves its place, so they do not move when it appears. */
+.ledger-rows { height: 200px; margin: var(--s-5) 0; padding-right: var(--s-4); overflow-y: auto; scrollbar-gutter: stable; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ledger-rows table { width: 100%; border-collapse: collapse; font-size: var(--fs-small); font-variant-numeric: tabular-nums; }
 .ledger-rows th, .ledger-rows td { padding: 10px 0 10px var(--s-3); border-bottom: 1px solid var(--line); text-align: right; font-weight: 400; line-height: 1.35; white-space: nowrap; }
 .ledger-rows th:first-child { padding-left: 0; text-align: left; white-space: normal; }
 .ledger-rows thead th { position: sticky; top: 0; z-index: 1; background: var(--white); color: var(--muted); font-size: var(--fs-small); font-style: italic; }
@@ -33,5 +34,6 @@
   .vontry-skills > li { column-gap: var(--s-7); }
   .ledger { grid-template-rows: auto 1fr; }
   .ledger-card { grid-column: 2; grid-row: 1 / span 2; }
-  .ledger-rows { height: 336px; }
+  .ledger-rows { height: 336px; padding-right: var(--s-5); }
+  .ledger-rows table { font-size: var(--fs-body); }
 }
