@@ -22,3 +22,4 @@
 .lineage.has-pick .lineage-node:not(.is-on) { border-color: var(--line); color: var(--muted); }
 .lineage-status { min-height: 3em; margin: var(--s-5) 0 0; }
 @media (max-width: 767px) { .lineage-node { padding: 8px 12px; } }
+@media (hover: hover) and (pointer: fine) { .lineage-col { gap: var(--s-2); } .lineage-node { min-height: 36px; padding: 6px 14px; } }   /* a mouse needs less room than a finger */

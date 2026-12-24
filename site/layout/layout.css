@@ -4,11 +4,11 @@
   --content-max: 1120px;
   --nav-h: 88px;
   --gutter: 24px;
-  --section-y: 72px;
+  --section-y: 56px;
   --r-card: 16px; --r-photo: 24px; --r-input: 12px; --r-pill: 999px;
 }
 @media (min-width: 700px) { :root { --nav-h: 72px; } }
-@media (min-width: 768px) { :root { --gutter: 48px; --section-y: 120px; } }
+@media (min-width: 768px) { :root { --gutter: 48px; --section-y: 80px; } }
 
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; }

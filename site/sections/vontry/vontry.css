@@ -2,7 +2,7 @@
 .vontry-cover { padding: var(--section-y) 0; }
 .vontry-cover-grid { display: grid; gap: var(--s-7); align-items: center; }
 .vontry-cover .h2::after { margin-bottom: var(--s-2); }
-.vontry-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-9); padding-top: var(--section-y); padding-bottom: var(--section-y); }
+.vontry-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-8); padding-top: var(--section-y); padding-bottom: var(--section-y); }
 
 /* Try the ledger */
 .vontry-ledger { scroll-margin-top: calc(var(--nav-h) + var(--s-6)); }
@@ -25,15 +25,19 @@
 /* Skills, like the lines of a resume */
 .vontry-skills-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s-2) var(--s-5); margin-bottom: var(--s-5); }
 .vontry-skills { margin: 0; padding: 0; list-style: none; }
-.vontry-skills > li { display: grid; gap: var(--s-4); padding: var(--s-6) 0; border-top: 1px solid var(--line); }
+.vontry-skills > li { display: grid; gap: var(--s-4); align-content: start; padding: var(--s-5) 0; border-top: 1px solid var(--line); }
+.vontry-skill-name { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); width: 100%; }
 .vontry-proof { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin: 0; }
 
 @media (min-width: 768px) {
   .vontry-cover-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
-  .ledger, .vontry-skills > li { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-  .vontry-skills > li { column-gap: var(--s-7); }
+  .ledger { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .vontry-skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-7); }
+  .vontry-more { display: none; }
   .ledger { grid-template-rows: auto 1fr; }
   .ledger-card { grid-column: 2; grid-row: 1 / span 2; }
   .ledger-rows { height: 336px; padding-right: var(--s-5); }
   .ledger-rows table { font-size: var(--fs-body); }
 }
+/* Phones: a skill and its tools show first. The button opens what was done. */
+@media (max-width: 767px) { .vontry-did:not(.is-open) { display: none; } }

@@ -4,7 +4,7 @@
 }
 .h2::after {
   content: ''; display: block; width: 96px; height: 8px;
-  margin: 12px 0 var(--s-7); background: var(--gold);
+  margin: 12px 0 var(--s-6); background: var(--gold);
 }
 .h2.will-reveal::after { transform: scaleX(0); transform-origin: left; }
 .h2.will-reveal.is-in::after { transform: none; transition: transform 600ms var(--ease-out) 200ms; }

@@ -3,5 +3,4 @@
   border-radius: var(--r-card); padding: var(--s-5);
   transition: border-color var(--t-fast);
 }
-@media (min-width: 768px) { .card { padding: var(--s-6); } }
 @media (hover: hover) { .card:hover { border-color: var(--forest); } }

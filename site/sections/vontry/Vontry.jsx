@@ -1,4 +1,29 @@
 // Vontry, the project that gets its own section: a cover, a tour, a demo to play with, and a resume-style list of skills.
+
+// One skill, like a line on a resume. Only phones have the Show button. Wider screens always show everything.
+function VontrySkill({ skill, tools, did, proof, repo, id, startOpen }) {
+  const [open, setOpen] = React.useState(startOpen);
+  return (
+    <li data-reveal>
+      <div className="stack">
+        <div className="vontry-skill-name">
+          <h4 className="h3">{skill}</h4>
+          <button type="button" className="btn vontry-more" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}>
+            {open ? 'Hide' : 'Show'}<span className="visually-hidden"> what I did for {skill}</span>
+          </button>
+        </div>
+        <ul className="chips" aria-label={'Tools for ' + skill}>{tools.map((tool) => <li key={tool} className="chip">{tool}</li>)}</ul>
+      </div>
+      <div id={id} className={open ? 'stack vontry-did is-open' : 'stack vontry-did'}>
+        <ul className="bullets">{did.map((line) => <li key={line}>{line}</li>)}</ul>
+        <p className="vontry-proof">
+          {proof.map(([text, path]) => <a key={path} className="link" href={`${repo}/blob/main/${path}`} target="_blank" rel="noopener">{text}</a>)}
+        </p>
+      </div>
+    </li>
+  );
+}
+
 function Vontry() {
   const { name, label, tagline, lead, status, dates, repo, shot, walk, skillsTitle, skills } = CONTENT.vontry;
   return (
@@ -35,20 +60,7 @@ function Vontry() {
             <p className="label">{dates}</p>
           </div>
           <ul className="vontry-skills">
-            {skills.map(({ skill, tools, did, proof }) => (
-              <li key={skill} data-reveal>
-                <div className="stack">
-                  <h4 className="h3">{skill}</h4>
-                  <ul className="chips" aria-label={'Tools for ' + skill}>{tools.map((tool) => <li key={tool} className="chip">{tool}</li>)}</ul>
-                </div>
-                <div className="stack">
-                  <ul className="bullets">{did.map((line) => <li key={line}>{line}</li>)}</ul>
-                  <p className="vontry-proof">
-                    {proof.map(([text, path]) => <a key={path} className="link" href={`${repo}/blob/main/${path}`} target="_blank" rel="noopener">{text}</a>)}
-                  </p>
-                </div>
-              </li>
-            ))}
+            {skills.map((item, i) => <VontrySkill key={item.skill} {...item} repo={repo} id={'vontry-did-' + i} startOpen={i === 0} />)}
           </ul>
         </div>
       </div>

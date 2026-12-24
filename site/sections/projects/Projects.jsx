@@ -59,7 +59,7 @@ function ProjectCard({ project, open, onToggle }) {
 
 function Projects({ projects }) {
   const [tool, setTool] = React.useState('All');
-  const [picked, setPicked] = React.useState(undefined); // undefined: nobody chose yet, so the first data walk is open
+  const [openSlug, setOpenSlug] = React.useState(null); // the card whose data walk is open
   const grid = React.useRef(null);
   const play = React.useRef(null);
 
@@ -67,20 +67,20 @@ function Projects({ projects }) {
   projects.forEach((p) => p.tools.forEach((t) => uses.set(t, (uses.get(t) || 0) + 1)));
   const filters = ['All', ...[...uses.keys()].filter((t) => uses.get(t) > 1).sort((a, b) => uses.get(b) - uses.get(a))];
   const shown = projects.filter((p) => tool === 'All' || p.tools.includes(tool));
-  const openSlug = picked === undefined ? projects.find((p) => p.walk)?.slug : picked;
 
   const change = (update) => { play.current = Motion.snapshot(grid.current); update(); };
   React.useLayoutEffect(() => {
     if (!play.current) return;
     play.current();
     play.current = null;
-  }, [tool, picked]);
+  }, [tool, openSlug]);
 
   const toggle = (slug) => {
-    change(() => setPicked(openSlug === slug ? null : slug));
+    change(() => setOpenSlug(openSlug === slug ? null : slug));
     requestAnimationFrame(() => {
       const card = grid.current.querySelector(`[data-key="${slug}"]`);
-      if (card && card.getBoundingClientRect().top < 72) card.scrollIntoView({ block: 'start' });
+      const navBottom = document.querySelector('.nav').offsetHeight;
+      if (card && card.getBoundingClientRect().top < navBottom) card.scrollIntoView({ block: 'start' });
     });
   };
 
@@ -94,7 +94,7 @@ function Projects({ projects }) {
           ))}
         </div>
         <p className="visually-hidden" role="status">{shown.length} {shown.length === 1 ? 'project' : 'projects'} shown</p>
-        <div ref={grid} className="grid grid-2 project-grid">
+        <div ref={grid} className="grid project-grid">
           {shown.map((p) => <ProjectCard key={p.slug} project={p} open={openSlug === p.slug} onToggle={() => toggle(p.slug)} />)}
         </div>
       </div>

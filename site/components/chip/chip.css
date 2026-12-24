@@ -1,4 +1,4 @@
-.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; align-content: start; }
 .chip {
   background: var(--forest); color: var(--cream);
   border: 1px solid var(--forest); border-radius: var(--r-pill);
