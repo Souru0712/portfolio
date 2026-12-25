@@ -1,5 +1,7 @@
 # Form field
 
+No section uses this right now. `sections/contact/contact.md` says why there is no contact form.
+
 White field, muted border, 12 px corners. [Web] The label is always visible above the field. The old form only had placeholders, which disappear when you type.
 
 ```html

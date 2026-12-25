@@ -14,7 +14,6 @@ Tags in every file: **[Brand]** is approved on Instagram, do not change it. **[W
 portfolio/
 ├── CLAUDE.md                 working rules, read automatically
 ├── DESIGN.md                 this map
-├── MIGRATION.md              old site to new site, step by step
 ├── README.md, SKILL.md       replace the terminal versions
 ├── vercel.json, api/         stay where they are
 └── site/                     everything the browser loads
@@ -67,5 +66,5 @@ Things point one way only. A component never knows which section it is in. Found
 | skills | section-heading, lineage-map, chip |
 | experience | section-heading, card |
 | resume | section-heading, key-figure, button |
-| contact | section-heading, form-field, button, text-link |
+| contact | section-heading, card, button, text-link |
 | footer | none |
