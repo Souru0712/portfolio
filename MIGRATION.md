@@ -2,7 +2,7 @@
 
 From the terminal site in `ui_kits/portfolio/` to `site/`. Work on a branch. Delete this file when it is done.
 
-**Status:** steps 1 to 3 and 5 are done. Step 4 waits for Oscar’s yes.
+**Status:** steps 1 to 4 are done. One check in step 5 is open: the contact form.
 
 ## 1. Move with `git mv`
 
@@ -35,9 +35,9 @@ In `vercel.json`, change both destinations from `/ui_kits/portfolio/` to `/site/
 
 Each section's `.md` says what it uses and what it replaces. The old files style with inline objects and fixed colors. Replace those with classes.
 
-## 4. Remove, after Oscar says yes
+## 4. Removed
 
-Not used by the new site: `ui_kits/`, root `colors_and_type.css`, root `assets/`, `preview/`, `scraps/`, and `uploads/` (its photo is a copy of `profile.jpg`; its lofi `.mp3` is a different song from `boot.mp3`, so ask first).
+Oscar said yes on December 25, 2026. Gone: `ui_kits/`, root `colors_and_type.css`, root `assets/`, `preview/`, `scraps/` and `uploads/`. The new site used none of them, and git history still has them.
 
 ## 5. Done when
 
